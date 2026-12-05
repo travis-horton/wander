@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**wander #44: Bump engine.io from 6.6.11 to 6.6.13** · [PR #44](https://github.com/travis-horton/wander/pull/44) · merged 26.1205.1443 · v1.0.17
+- Behind the scenes: an automatic dependency update — "Bump engine.io from 6.6.11 to 6.6.13".
+
 **wander #42: Bump ws, engine.io and socket.io-adapter** · [PR #42](https://github.com/travis-horton/wander/pull/42) · merged 26.1205.1443 · v1.0.16
 - Behind the scenes: an automatic dependency update — "Bump ws, engine.io and socket.io-adapter".
 
