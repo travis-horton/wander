@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**wander #42: Bump ws, engine.io and socket.io-adapter** · [PR #42](https://github.com/travis-horton/wander/pull/42) · merged 26.1205.1443 · v1.0.16
+- Behind the scenes: an automatic dependency update — "Bump ws, engine.io and socket.io-adapter".
+
 **wander #41: Bump body-parser from 1.20.8 to 1.20.9** · [PR #41](https://github.com/travis-horton/wander/pull/41) · merged 26.1205.1443 · v1.0.15
 - Behind the scenes: an automatic dependency update — "Bump body-parser from 1.20.8 to 1.20.9".
 
