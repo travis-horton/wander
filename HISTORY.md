@@ -2,6 +2,11 @@
 
 Newest first, back to the project's first day.
 
+## December 2026
+
+**wander #40: Bump cross-spawn from 7.0.6 to 7.1.2** · [PR #40](https://github.com/travis-horton/wander/pull/40) · merged 26.1205.1441 · v1.0.14
+- Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.6 to 7.1.2".
+
 ## October 2026
 
 **wander #39: the change log keeper, refreshed (current checkout step)** · [PR #39](https://github.com/travis-horton/wander/pull/39) · merged 26.1017.1355 · v1.0.13
