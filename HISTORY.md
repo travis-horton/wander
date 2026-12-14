@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**wander #46: library updates retry their merge instead of getting stuck** · [PR #46](https://github.com/travis-horton/wander/pull/46) · merged 26.1214.1000 · v1.0.20
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **wander #45: Bump qs from 6.16.0 to 6.16.2** · [PR #45](https://github.com/travis-horton/wander/pull/45) · merged 26.1214.0933 · v1.0.19
 - Behind the scenes: an automatic dependency update — "Bump qs from 6.16.0 to 6.16.2".
 
